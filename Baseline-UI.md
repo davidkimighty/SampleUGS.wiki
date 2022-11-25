@@ -7,7 +7,7 @@
 - UI Slot
 - UI Knob
 
-### Interaction States
+## Interaction States
 `BasePointerInteractable`를 상속받는 모든 베이스라인 UI 컴포넌트는 다음 상태들을 기준으로 동작하게 된다. 
 
 <table>
@@ -48,7 +48,7 @@
 <td><tt>OnHide</tt></td></tr>
 </table>
 
-### Features
+## Features
 각 기능들은 설정된 UI 타겟의 인터렉션 상태에 따라 기능을 실행한다.
 
 <table>
