@@ -1,4 +1,4 @@
-# Baseline UI
+# Overview
 **Baseline UI**는 커스텀 UI 컴포넌트로 **Preset**과 **Event** 기반으로 동작한다. Preset 활용을 통해 재활용성을 높이고 손쉬운 수정이 가능하다.
 
 페키지와 함께 제공되는 베이스라인 UI 컴포넌트는 다음과 같다.
@@ -74,10 +74,10 @@
 <td>UI 타겟의 드래그 기능을 활성화 시켜준다.</td>
 </table>
 
-## 1. UI Button
+# UI Button
 
-## 2. UI Panel
+# UI Panel
 
-## 3. UI Slot
+# UI Slot
 
-## 4. UI Knob
+# UI Knob
