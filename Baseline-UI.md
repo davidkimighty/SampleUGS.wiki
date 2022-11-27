@@ -1,15 +1,4 @@
-# Baseline UI
-
-<!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li><a href="#overview">Overview</a></li>
-    <li><a href="#ui-button">UI Button</a></li>
-  </ol>
-</details>
-
-## Overview
+# Overview
 **Baseline UI**는 커스텀 UI 컴포넌트로 **Preset**과 **Event** 기반으로 동작한다. Preset 활용을 통해 재활용성을 높이고 손쉬운 수정이 가능하다.
 
 페키지와 함께 제공되는 베이스라인 UI 컴포넌트는 다음과 같다.
@@ -18,7 +7,7 @@
 - UI Slot
 - UI Knob
 
-### Interaction States
+## Interaction States
 `BasePointerInteractable`를 상속받는 모든 베이스라인 UI 컴포넌트는 다음 상태들을 기준으로 동작하게 된다. 
 
 <table>
@@ -59,7 +48,7 @@
 <td><tt>OnHide</tt></td></tr>
 </table>
 
-### Features
+## Features
 각 기능들은 설정된 UI 타겟의 인터렉션 상태에 따라 기능을 실행한다.
 
 <table>
@@ -85,10 +74,10 @@
 <td>UI 타겟의 드래그 기능을 활성화 시켜준다.</td>
 </table>
 
-## UI Button
+# UI Button
 
-## UI Panel
+# UI Panel
 
-## UI Slot
+# UI Slot
 
-## UI Knob
+# UI Knob
