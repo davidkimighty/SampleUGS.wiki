@@ -1,11 +1,5 @@
 # Overview
-**Baseline UI**는 커스텀 UI 컴포넌트로 **Preset**과 **Event** 기반으로 동작한다. Preset 활용을 통해 재활용성을 높이고 손쉬운 수정이 가능하다.
-
-페키지와 함께 제공되는 베이스라인 UI 컴포넌트는 다음과 같다.
-- UI Button
-- UI Panel
-- UI Slot
-- UI Knob
+**Baseline UI**는 커스텀 UI 컴포넌트로 **Preset**과 **Event** 기반으로 동작한다. Preset을 사용해 재활용성을 높이고 손쉬운 수정이 가능하다.
 
 ## Interaction States
 `BasePointerInteractable`를 상속받는 모든 베이스라인 UI 컴포넌트는 다음 상태들을 기준으로 동작하게 된다. 
@@ -48,36 +42,41 @@
 <td><tt>OnHide</tt></td></tr>
 </table>
 
-## Features
-각 기능들은 설정된 UI 타겟의 인터렉션 상태에 따라 기능을 실행한다.
+# UI Components
 
-<table>
-<tr><th>Feature</th>
-<th>Description</th>
+## UI Button
+<img width="615" alt="Screenshot 2022-11-28 at 10 09 31 AM" src="https://user-images.githubusercontent.com/32338791/204171457-474a52bd-7ff5-4bc9-a559-e2dc47490f77.png">
 
-<tr><td>UI Color Feature</td>
-<td>UI 타겟의 Interaction State에 따라 Preset에 정해진 색으로 바꾼다.</td>
+## UI Panel
+In progress...
 
-<tr><td>UI Audio Feature</td>
-<td>Preset에 정해진 오디오 클립을 재생한다.</td>
+# UI Features
 
-<tr><td>UI Sprite Feature</td>
-<td>Image 컴포넌트가 있는 UI만 사용할 수 있고 Preset에 정해진 Sprite로 교체한다.</td>
+## UI Color Feature
+UI 타겟의 Interaction State에 따라 Preset에 정해진 색으로 바꾼다.
 
-<tr><td>UI Scale Feature</td>
-<td>UI 타겟의 스케일을 Preset에 정해진 크기로 바꾼다.</td>
+<img width="620" alt="Screenshot 2022-11-28 at 10 13 58 AM" src="https://user-images.githubusercontent.com/32338791/204172347-44b47e30-52f5-47d8-8108-537d8880e472.png">
 
-<tr><td>UI Animation Feature</td>
-<td>UI 타겟의 Animator를 Interaction State에 따라 애니메이션을 재생한다.</td>
 
-<tr><td>UI Drag Feature</td>
-<td>UI 타겟의 드래그 기능을 활성화 시켜준다.</td>
-</table>
+## UI Sprite Feature
+Image 컴포넌트가 있는 UI만 사용할 수 있고 Preset에 정해진 Sprite로 교체한다.
 
-# UI Button
+<img width="622" alt="Screenshot 2022-11-28 at 10 28 12 AM" src="https://user-images.githubusercontent.com/32338791/204172956-a2931e69-1584-46d3-a86e-16aefff97d4e.png">
 
-# UI Panel
 
-# UI Slot
+## UI Audio Feature
+Preset에 정해진 오디오 클립을 재생한다.
 
-# UI Knob
+<img width="622" alt="Screenshot 2022-11-28 at 10 27 27 AM" src="https://user-images.githubusercontent.com/32338791/204172945-228fef7e-ba7a-46bb-af43-7592e0b9b441.png">
+
+
+## UI Animation Feature
+UI 타겟의 Animator를 Interaction State에 따라 애니메이션을 재생한다.
+
+<img width="622" alt="Screenshot 2022-11-28 at 10 27 07 AM" src="https://user-images.githubusercontent.com/32338791/204172916-ac4d63ed-888c-4661-a549-eee2870a569a.png">
+
+
+## UI Drag Feature
+UI 타겟의 드래그 기능을 활성화 시켜준다.
+
+<img width="628" alt="Screenshot 2022-11-28 at 10 25 32 AM" src="https://user-images.githubusercontent.com/32338791/204172641-5d724937-6e02-4480-9316-b8ee07f25f77.png">
