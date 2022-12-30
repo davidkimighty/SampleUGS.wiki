@@ -1,7 +1,21 @@
-# Overview
+# Features
+
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li><a href="#baseline-ui">Baseline UI</a></li>
+  </ol>
+</details>
+
+<br />
+
+# Baseline UI
+
+## Overview
 **Baseline UI**는 커스텀 UI 컴포넌트로 **Preset**과 **Event** 기반으로 동작한다. Preset을 사용해 재활용성을 높이고 손쉬운 수정이 가능하다.
 
-## Interaction States
+### Interaction States
 `BasePointerInteractable`를 상속받는 모든 베이스라인 UI 컴포넌트는 다음 상태들을 기준으로 동작하게 된다. 
 
 <table>
@@ -42,9 +56,9 @@
 <td><tt>OnHide</tt></td></tr>
 </table>
 
-# UI Components
+## UI Components
 
-## UI Button
+### UI Button
 `UIButton` 컴포넌트는 버튼 최상단에 위치해야됨. Button Object를 설정하고 원하는 버튼 타입을 설정한다.\
 사용하는 UI Feature가 있다면 레퍼런스를 참조한다.
 
