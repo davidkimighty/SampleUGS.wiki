@@ -165,7 +165,7 @@ Supported UI states are all of the base states + interaction states (State.Hover
 public override void ChangeState (State state, bool playAudio = true, bool invokeEvent = true)
 ```
 
-##### Parameters
+**[ Parameters ]**\
 `state` enum\
 The `BaseUI.State` is to be changed.
 
@@ -175,5 +175,5 @@ Whether to play audio during the state change.
 `invokeEvent` bool\
 Whether to invoke an event on state change.
 
-##### Returns
+**[ Returns ]**\
 `void`
