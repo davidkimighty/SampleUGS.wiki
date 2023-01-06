@@ -71,7 +71,7 @@ Supported UI states (State.Default, State.Interactive, State.NonInteractive, Sta
 public virtual void ChangeState (State state, bool playAudio = true, bool invokeEvent = true)
 ```
 
-** [ Parameters ]**\
+**[ Parameters ]**\
 `state` enum\
 The `BaseUI.State` is to be changed.
 
